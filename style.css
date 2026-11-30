@@ -88,8 +88,10 @@ section{
 /* Skills */
 .skills h4{
     font-size: 20px;
+    color: #2640d2;
+
 }
-.skills h4{
+.skills p {
     font-size: 15px;
 }
 
