@@ -62,10 +62,17 @@ section{
 
 /* about */
 .about h5{
+    font-size:15px;
     font-size: 20px;
 }
 .about h4{
     font-size: 15px;
+    color: #373737;
+}
+.about p{
+    font-size: 15px;
+    padding-left: 15px;
+    line-height: 1.7;
 }
 
 /* experience */
