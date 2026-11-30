@@ -73,6 +73,9 @@ section{
 }
 
 /* about */
+.about{
+    background-color: rgb(211, 211, 245);
+}
 .about h5{
     font-size:23px;
     font-size: 20px;
@@ -88,6 +91,9 @@ section{
 }
 
 /* experience */
+.experience {
+    background-color: rgb(208, 252, 219);
+}
 .experience h4{
     font-size: 23px;
     color: #2640d2;
@@ -99,6 +105,10 @@ section{
 }
 
 /* Skills */
+.skills {
+    background-color: rgb(248, 239, 217);
+}
+
 .skills h4{
     font-size: 23px;
     color: #2640d2;
@@ -109,6 +119,9 @@ section{
 }
 
 /* Projects */
+.projects {
+    background-color: rgb(236, 235, 248);
+}
 .projects h4{
     font-size: 23px;
     color: #2640d2;
@@ -126,7 +139,7 @@ section{
 .projects > div >div > div > div{
     flex: 1;
     padding: 20px;
-    background-color: rgb(243, 248, 252);
+    background-color: rgb(246, 233, 249);
     border-radius: 8px;
     border: 1px solid rgb(192, 192, 218);
 
@@ -137,6 +150,9 @@ section{
 }
 
 /* education */
+.education {
+    background-color: rgb(255, 245, 255);
+}
 .education h4{
     font-size: 23px;
     color: #2640d2;
