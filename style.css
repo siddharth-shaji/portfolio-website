@@ -77,9 +77,11 @@ section{
 
 /* experience */
 .experience h4{
-    font-size: 20px;
+    font-size: 22px;
+        color: #2640d2;
+
 }
-.experience h4{
+.experience p{
     font-size: 15px;
 }
 
