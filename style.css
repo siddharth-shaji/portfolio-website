@@ -34,8 +34,8 @@ header{
     text-decoration: none;
     font-size: 14px;
     padding : 10px 10px;
-    color: black;
-    background-color: aqua;
+    color: rgb(255, 255, 255);
+    background-color: rgb(72, 146, 231);
     border-radius: 10px;
         margin-bottom: px;
 
@@ -200,13 +200,53 @@ section{
     font-size: 15px;
     margin: 8px;
 }
-
+/* footer */
+footer{
+    background-color: #a7c0ff;
+    padding: 20px 20px;
+    border-radius: 10px;
+    text-align: center;
+}
 footer h4 {
     font-size: 20px;
+    color:#1c2d59 ;
 }
+.footer-info{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.footer-info img{
+    width:30px;
+    height:30px;
+    object-fit: contain;
+    /* border-radius: 6px; */
+}
+.gh{
+    border-radius: 10px;
+}
+.In{
+    border-radius: 10px;
+}
+.pn{
+    border-radius: 10px;
+}
+.footer-info div{
+    display: flex;
+    align-items: center;
+    gap: 9px;
 
-footer ul {
-    justify-content: flex-start;
+}
+.footer-info a{
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    text-decoration: none;
+    color: #333;
+}
+.footer-info p{
+    margin:0;
 }
 
 
