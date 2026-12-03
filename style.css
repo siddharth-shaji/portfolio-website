@@ -2,7 +2,7 @@ body{
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
     margin: 0;
     background-color: #f5f7fc;
-    padding: 0 30px;
+    padding: 0 40px;
     color: #333;
 
 }
@@ -14,10 +14,34 @@ header{
     margin: 0;
     border-bottom: 1px solid rgb(29, 75, 168);
 }
-.logo h1 {
+.one {
     color: rgb(28, 28, 179);
-    font-size: 27px;
+    font-size: 18px;
 }
+.two{
+    color:black;
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 5px;
+
+}
+.three{
+    color:rgb(84, 153, 205);
+    font-size: 11px;
+    font-weight: 600;
+}
+.f-button{
+    text-decoration: none;
+    font-size: 14px;
+    padding : 10px 10px;
+    color: black;
+    background-color: aqua;
+    border-radius: 10px;
+        margin-bottom: px;
+
+
+}
+
 ul{
     display: flex;
     justify-content: space-between;
