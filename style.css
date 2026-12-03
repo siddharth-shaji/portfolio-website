@@ -92,7 +92,7 @@ section{
 
 /* experience */
 .experience {
-    background-color: rgb(208, 252, 219);
+    background-color: rgb(199, 218, 244);
 }
 .experience h4{
     font-size: 23px;
@@ -106,12 +106,18 @@ section{
 
 /* Skills */
 .skills {
-    background-color: rgb(248, 239, 217);
+    background-color: rgb(226, 233, 250);
 }
-
 .skills h4{
     font-size: 23px;
     color: #2640d2;
+}
+.skill-items{
+    display: inline-block;
+    gap: 5px;
+    padding: 10px 20px;
+    background-color: aliceblue;
+    border-radius: 20px;
 
 }
 .skills p {
